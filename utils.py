@@ -57,9 +57,9 @@ def history_to_dataframe(history_json):
     try:
         data = history_json if isinstance(history_json, list) else json.loads(history_json)
 
-        df = pd.Dataframe(data)
+        df = pd.DataFrame(data)
 
-        if 'Date' in df.Columns:
+        if 'Date' in df.columns:
             df.set_index('Date', inplace=True)
             df.index = pd.to_datetime(df.index,error="coerce")
         

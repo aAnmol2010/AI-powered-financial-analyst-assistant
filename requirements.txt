@@ -1,1 +1,8 @@
-pip freeze > requirements.txt
+flask
+flask_sqlalchemy
+python-dotenv
+yfinance
+pandas
+reportlab
+markdown
+google-generativeai
